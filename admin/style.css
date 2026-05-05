@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #eef2ff, #f8fbff);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: white;
+    border-radius: 12px;
+    margin: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-weight: 600;
+    color: #4A90E2;
+}
+
+.menu a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #555;
+}
+
+.btn {
+    background: #4A90E2;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.hero-text h1 {
+    font-size: 30px;
+}
+
+.hero-text span {
+    color: #4A90E2;
+}
+
+.search-box input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.search-box button {
+    padding: 10px;
+    background: #4A90E2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* STAT */
+.stats {
+    display: flex;
+    gap: 20px;
+    margin: 20px;
+}
+
+.stat {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* KATEGORI */
+.kategori {
+    display: flex;
+    gap: 10px;
+    margin: 20px;
+}
+
+.kategori div {
+    background: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+
+/* CARD */
+.container {
+    margin: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.status {
+    margin-top: 10px;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.tersedia {
+    background: #d4f8e8;
+    color: green;
+}
+
+.dipinjam {
+    background: #ffe0e0;
+    color: red;
+}
